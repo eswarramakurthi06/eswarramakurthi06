@@ -18,8 +18,8 @@
 - 🤝 Looking for guidance in **API Design & Database Optimization**
 - 💬 Ask me about **Flutter, Node.js, Express, MongoDB & REST APIs**
 - 📫 Reach me at **eswarramakurthi@gmail.com**
-- 📄 Resume:  
-  👉 https://drive.google.com/file/d/1uWSrQth8u12blSLEQxdzN3RfBdceVTVQ/view
+- 📄 Resume: [View Resume](https://drive.google.com/file/d/1yEspcf3X7XytNmHcsd6R1qae5SMwroXz/view)
+
 - ⚡ Fun fact: **I build end-to-end solutions from Mobile Apps to Cloud Databases 🚀**
 
 ---
