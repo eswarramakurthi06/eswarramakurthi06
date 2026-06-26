@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Eswar</h1>
 <h3 align="center">
 🚀 Full-Stack Developer | Flutter & MERN Stack <br/>
-🎓 3rd Year B.Tech CSE Student | Building Scalable Applications
+🎓 Final Year B.Tech CSE Student | Building Scalable Applications
 </h3>
 
 <p align="center">
